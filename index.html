@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Тренажёр английских слов</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Тренажёр английских слов</h2>
+
+    <div id="statsBlock" class="hidden">
+        <h3>Статистика сессии</h3>
+        <p>Процент верных ответов: <span id="percentResult">0</span>%</p>
+        <p>Слова с ошибками:</p>
+        <ul id="errorsList"></ul>
+        <button id="btnRepeatErrors" class="hidden">Режим повторения ошибок</button>
+    </div>
+
+    <div id="startBlock">
+        <h3>Начать диктант</h3>
+        <label>Количество слов: 
+            <select id="wordCount">
+                <option value="5">5</option>
+                <option value="10">10</option>
+                <option value="all">Все доступные</option>
+            </select>
+        </label>
+        <button id="btnStart">Начать</button>
+    </div>
+
+    <div id="dictationBlock" class="hidden">
+        <h3>Перевод: <span id="currentTranslation"></span></h3>
+        <input type="text" id="answerInput" placeholder="Введите английское слово">
+        <button id="btnAnswer">Ответить</button>
+        <p id="feedbackMsg"></p>
+    </div>
+
+    <div id="dictionaryBlock">
+        <h3>Управление словарем</h3>
+        <div>
+            <input type="text" id="newEng" placeholder="Английское слово">
+            <input type="text" id="newRus" placeholder="Перевод">
+            <button id="btnAddWord">Добавить</button>
+            <button id="btnResetWords">Сбросить словарь</button>
+        </div>
+        <ul id="dictionaryList"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

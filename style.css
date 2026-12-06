@@ -1,0 +1,15 @@
+.hidden {
+    display: none !important;
+}
+
+#statsBlock {
+    border: 1px solid black;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+#dictionaryBlock {
+    margin-top: 30px;
+    border-top: 1px solid #ccc;
+    padding-top: 10px;
+}
